@@ -5,6 +5,15 @@
 
 ---
 
+## 바로 실행하기 (Windows 실행 파일)
+
+Python 설치 없이 아래 링크에서 실행 파일(`FaceBlur-Windows.exe`)을 내려받아 바로 실행할 수 있습니다.
+
+- **[최신 릴리즈 페이지 (v1.0.0)](https://github.com/ll7098ll/face-blur-desktop/releases/latest)**
+- **[FaceBlur-Windows.exe 직접 다운로드](https://github.com/ll7098ll/face-blur-desktop/releases/download/v1.0.0/FaceBlur-Windows.exe)**
+
+---
+
 ## 주요 기능
 
 - **고정밀 오프라인 얼굴 인식 (`SCRFD det_10g.onnx` + 멀티스케일 타일링)**
