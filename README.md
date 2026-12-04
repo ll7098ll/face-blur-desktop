@@ -1,9 +1,62 @@
+<div align="center">
+
+![얼굴블러 (FaceBlur Desktop) Banner](./docs/assets/banner.svg)
+
 # 얼굴블러 (FaceBlur Desktop)
 
-100% 오프라인으로 동작하는 **Windows 네이티브 얼굴 자동 블러 & EXIF 메타데이터 삭제 데스크톱 앱**입니다.  
-사진을 서버로 업로드하지 않고 내 PC 내부에서만 **InsightFace SCRFD(`det_10g.onnx`)** 모델로 얼굴을 정밀 감지하며, 여러 장의 사진을 동시에 불러와 클릭 한 번으로 원하는 얼굴만 남긴 뒤 EXIF·GPS 정보 없이 안전하게 저장할 수 있습니다.
+**InsightFace SCRFD 기반 100% 오프라인 Windows 얼굴 자동 블러 & EXIF 메타데이터 삭제 데스크톱 앱**  
+*100% Offline Windows Desktop App for Automatic Face Anonymization & EXIF Stripping*
+
+![Python](https://img.shields.io/badge/Python-ONNX_Runtime-3776AB?style=flat-square&logo=python&logoColor=white) ![AI_Model](https://img.shields.io/badge/AI_Model-InsightFace_SCRFD-4338CA?style=flat-square) ![Privacy](https://img.shields.io/badge/Privacy-100%25_Offline_EXIF_Strip-059669?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-4338CA?style=flat-square)](./LICENSE)
+
+[✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+
+</div>
 
 ---
+
+## ✨ 핵심 기능
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="완전 오프라인 고정밀 얼굴 감지 (SCRFD)" />
+      <strong>완전 오프라인 고정밀 얼굴 감지 (SCRFD)</strong><br/><br/>
+      사진이 외부 서버로 단 1바이트도 전송되지 않으며, 로컬 `det_10g.onnx` 모델이 다인원·측면 얼굴까지 정밀 검출합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="다중 사진 일괄 처리 & 클릭 선택 블러" />
+      <strong>다중 사진 일괄 처리 & 클릭 선택 블러</strong><br/><br/>
+      학교 행사·현장체험학습 사진 수십 장을 한 번에 불러와 원하는 얼굴만 클릭으로 블러 해제/적용할 수 있습니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="EXIF · GPS 위치정보 자동 완전 삭제" />
+      <strong>EXIF · GPS 위치정보 자동 완전 삭제</strong><br/><br/>
+      저장 시 촬영 위치(GPS), 기기 모델, 시간 등 민감한 메타데이터를 자동 스트립하여 개인정보 유출을 차단합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="단일 Windows 실행 파일(.exe) 패키징" />
+      <strong>단일 Windows 실행 파일(.exe) 패키징</strong><br/><br/>
+      Python 환경 설치 없이 교사·담당자가 바로 실행할 수 있는 네이티브 Windows 데스크톱 빌드 파이프라인을 제공합니다.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ 아키텍처 및 워크플로
+
+<div align="center">
+
+![얼굴블러 (FaceBlur Desktop) Architecture & Workflow](./docs/assets/architecture.svg)
+
+</div>
+
+---
+
+## 📖 상세 안내 및 가이드
 
 ## 바로 실행하기 (Windows 실행 파일)
 

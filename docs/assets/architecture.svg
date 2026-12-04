@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" fill="none" role="img" aria-label="로컬 사진 일괄 로드 → SCRFD ONNX 얼굴 검출 → 클릭 선택 블러 편집 → EXIF 제거 안전 저장">
+  <defs>
+    <marker id="wf-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1L10 5L0 9Z" fill="#4338CA"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="300" rx="18" fill="#11131B" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+  <text x="36" y="44" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', -apple-system, sans-serif" font-size="18" font-weight="700">로컬 사진 일괄 로드 → SCRFD ONNX 얼굴 검출 → 클릭 선택 블러 편집 → EXIF 제거 안전 저장</text>
+  <g transform="translate(36, 72)">
+    <rect width="234" height="196" rx="12" fill="#1C1F2B" stroke="#4338CA" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="16" y="16" width="68" height="22" rx="6" fill="#4338CA" fill-opacity="0.18"/>
+    <text x="50" y="31" fill="#4338CA" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">STEP 1</text>
+    <text x="16" y="64" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="700">로컬 이미지 로드</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 드래그앤드롭 다중 입력</text>
+    <text x="16" y="118" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 네트워크 전송 0% 보장</text>
+    <text x="16" y="142" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 원본 비파괴 프리뷰</text>
+    <text x="16" y="178" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="10.5">app/ui/</text>
+  </g>
+  <line x1="270" y1="170" x2="300" y2="170" stroke="#4338CA" stroke-width="2" marker-end="url(#wf-arrow)"/>
+  <g transform="translate(304, 72)">
+    <rect width="234" height="196" rx="12" fill="#1C1F2B" stroke="#6366F1" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="16" y="16" width="68" height="22" rx="6" fill="#6366F1" fill-opacity="0.18"/>
+    <text x="50" y="31" fill="#6366F1" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">STEP 2</text>
+    <text x="16" y="64" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="700">SCRFD AI 얼굴 감지</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• InsightFace det_10g.onnx</text>
+    <text x="16" y="118" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 다인원·소형 얼굴 정밀 탐지</text>
+    <text x="16" y="142" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 바운딩 박스 자동 인덱싱</text>
+    <text x="16" y="178" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="10.5">app/core/ · models/</text>
+  </g>
+  <line x1="538" y1="170" x2="568" y2="170" stroke="#4338CA" stroke-width="2" marker-end="url(#wf-arrow)"/>
+  <g transform="translate(572, 72)">
+    <rect width="234" height="196" rx="12" fill="#1C1F2B" stroke="#38BDF8" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="16" y="16" width="68" height="22" rx="6" fill="#38BDF8" fill-opacity="0.18"/>
+    <text x="50" y="31" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">STEP 3</text>
+    <text x="16" y="64" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="700">선택 블러 · 강도 조정</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 개별 얼굴 클릭 토글</text>
+    <text x="16" y="118" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 모자이크/가우시안 블러</text>
+    <text x="16" y="142" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 수동 영역 추가 지원</text>
+    <text x="16" y="178" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="10.5">app/ui/ · core/</text>
+  </g>
+  <line x1="806" y1="170" x2="836" y2="170" stroke="#4338CA" stroke-width="2" marker-end="url(#wf-arrow)"/>
+  <g transform="translate(840, 72)">
+    <rect width="234" height="196" rx="12" fill="#1C1F2B" stroke="#10B981" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="16" y="16" width="68" height="22" rx="6" fill="#10B981" fill-opacity="0.18"/>
+    <text x="50" y="31" fill="#10B981" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">STEP 4</text>
+    <text x="16" y="64" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="700">EXIF 삭제 · 일괄 저장</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• GPS·카메라 메타데이터 제거</text>
+    <text x="16" y="118" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 고화질 일괄 내보내기</text>
+    <text x="16" y="142" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• PyInstaller EXE 패키징</text>
+    <text x="16" y="178" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="10.5">build_exe.py · tests/</text>
+  </g>
+</svg>
