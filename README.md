@@ -9,7 +9,7 @@
 
 ![Python](https://img.shields.io/badge/Python-ONNX_Runtime-3776AB?style=flat-square&logo=python&logoColor=white) ![AI_Model](https://img.shields.io/badge/AI_Model-InsightFace_SCRFD-4338CA?style=flat-square) ![Privacy](https://img.shields.io/badge/Privacy-100%25_Offline_EXIF_Strip-059669?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-4338CA?style=flat-square)](./LICENSE)
 
-[✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+[✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#바로-실행하기-windows-실행-파일) · [📁 프로젝트 구조](#프로젝트-구조) · [📚 상세 문서](#상세-문서)
 
 </div>
 
@@ -22,7 +22,7 @@
     <td width="50%" valign="top">
       <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="완전 오프라인 고정밀 얼굴 감지 (SCRFD)" />
       <strong>완전 오프라인 고정밀 얼굴 감지 (SCRFD)</strong><br/><br/>
-      사진이 외부 서버로 단 1바이트도 전송되지 않으며, 로컬 `det_10g.onnx` 모델이 다인원·측면 얼굴까지 정밀 검출합니다.
+      사진이 외부 서버로 단 1바이트도 전송되지 않으며, 로컬 <code>det_10g.onnx</code> 모델이 다인원·측면 얼굴까지 정밀 검출합니다.
     </td>
     <td width="50%" valign="top">
       <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="다중 사진 일괄 처리 & 클릭 선택 블러" />
@@ -46,7 +46,7 @@
 
 ---
 
-## 🏗️ 아키텍처 및 워크플로
+## 🔄 아키텍처 및 워크플로
 
 <div align="center">
 
@@ -55,8 +55,6 @@
 </div>
 
 ---
-
-## 📖 상세 안내 및 가이드
 
 ## 바로 실행하기 (Windows 실행 파일)
 
@@ -67,7 +65,7 @@ Python 설치 없이 아래 링크에서 실행 파일(`FaceBlur-Windows.exe`)�
 
 ---
 
-## 주요 기능
+## 🔍 세부 기능 안내
 
 - **고정밀 오프라인 얼굴 인식 (`SCRFD det_10g.onnx` + 멀티스케일 타일링)**
   - `onnxruntime` + `numpy` 기반의 경량 추론기로 동작하며, 정밀 감지 모드(기본 ON)에서는 전체 이미지 추론과 2×2 겹침 타일 추론을 결합해 배경 속 작은 얼굴·측면 얼굴까지 포착합니다.
